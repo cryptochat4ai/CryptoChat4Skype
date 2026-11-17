@@ -47,7 +47,7 @@ the user's devices, no copies of keys in messages.
 - 🎭 **Masking for Artificial Intelligences:** local models
   [Rizzo-PII](https://github.com/Rizzo-AI-Academy/rizzo-pii) + control decision model (trained with
   [Rizzo-Flow](https://github.com/Rizzo-AI-Academy/rizzo-flow) as its teacher) hide names and personal data on the
-  device before the text reaches the AI.
+  device before the text reaches the AI ([how we measure it](https://cryptochat4.ai/come-misuriamo)).
 
 ## What is in here
 
@@ -100,7 +100,7 @@ sui dispositivi dell'utente, nessuna copia delle chiavi nei messaggi.
 - 🎭 **Mascheramento per Intelligenze Artificiali:** modelli locali
   [Rizzo-PII](https://github.com/Rizzo-AI-Academy/rizzo-pii) + modello decisionale di controllo (addestrato con
   [Rizzo-Flow](https://github.com/Rizzo-AI-Academy/rizzo-flow) come insegnante) nascondono nomi e dati personali sul
-  dispositivo, prima che il testo arrivi all'AI.
+  dispositivo, prima che il testo arrivi all'AI ([come lo misuriamo](https://cryptochat4.ai/come-misuriamo)).
 
 ### Cosa contiene
 
