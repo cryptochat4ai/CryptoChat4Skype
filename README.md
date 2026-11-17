@@ -45,8 +45,9 @@ the user's devices, no copies of keys in messages.
   [ML-KEM-1024](https://en.wikipedia.org/wiki/ML-KEM) (NIST standards, highest level), the level the
   [NSA](https://en.wikipedia.org/wiki/Commercial_National_Security_Algorithm_Suite) requires for government systems.
 - 🎭 **Masking for Artificial Intelligences:** local models
-  [Rizzo-PII](https://github.com/Rizzo-AI-Academy/rizzo-pii) + control decision model hide names and personal data
-  on the device before the text reaches the AI.
+  [Rizzo-PII](https://github.com/Rizzo-AI-Academy/rizzo-pii) + control decision model (trained with
+  [Rizzo-Flow](https://github.com/Rizzo-AI-Academy/rizzo-flow) as its teacher) hide names and personal data on the
+  device before the text reaches the AI.
 
 ## What is in here
 
@@ -97,8 +98,9 @@ sui dispositivi dell'utente, nessuna copia delle chiavi nei messaggi.
   [ML-KEM-1024](https://it.wikipedia.org/wiki/Kyber) (standard NIST, livello massimo), il livello richiesto
   dall'[NSA](https://en.wikipedia.org/wiki/Commercial_National_Security_Algorithm_Suite) per i sistemi governativi.
 - 🎭 **Mascheramento per Intelligenze Artificiali:** modelli locali
-  [Rizzo-PII](https://github.com/Rizzo-AI-Academy/rizzo-pii) + modello decisionale di controllo nascondono nomi e
-  dati personali sul dispositivo, prima che il testo arrivi all'AI.
+  [Rizzo-PII](https://github.com/Rizzo-AI-Academy/rizzo-pii) + modello decisionale di controllo (addestrato con
+  [Rizzo-Flow](https://github.com/Rizzo-AI-Academy/rizzo-flow) come insegnante) nascondono nomi e dati personali sul
+  dispositivo, prima che il testo arrivi all'AI.
 
 ### Cosa contiene
 
