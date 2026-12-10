@@ -396,7 +396,7 @@ Public Class frmMain
             Try
 
                 ' avvia il brownser sul rispettivo link
-                System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/help")
+                System.Diagnostics.Process.Start("http://www.softandarts.com")
 
             Catch ex As Exception
 
@@ -1733,11 +1733,11 @@ Public Class frmMain
 
 
 
-                '' DOMINIO WWW.CRYPTOCHAT4.COM
+                '' DOMINIO http://www.softandarts.com
                 ''**********************************
                 strSPOT = "Message Crypted with CryptoChat 4 Skype (" & _
                           Versione & "): " & Chr(13) & _
-                          "download it from http://www.cryptochat4.com" & Chr(13) & Chr(13)
+                          "download it from http://www.softandarts.com" & Chr(13) & Chr(13)
 
 
                 ' LO SPOT IN FONDO E' UGUALE A QUELLO QUI SOPRA
@@ -2022,7 +2022,7 @@ Public Class frmMain
             "4 Skype Version 1.X.X." & VersioneDestinatario & " (or later) with the AUTOUPGRADE function found on the CryptoChat 4 Skype menu:" & "<BR>" & "<BR>" & _
             "<CENTER>" & "? (help menu) => Check New for Version. " & "</CENTER>" & "<BR>" & _
             "You can also upgrade manually by downloading the latest version from:" & _
-            "http://www.cryptochat4.com" & " " & " ( You will have to shutdown Crypto before installing it! )" & "<BR>" & _
+            "http://www.softandarts.com" & " " & " ( You will have to shutdown Crypto before installing it! )" & "<BR>" & _
             "<CENTER>" & "Thank you !" & "</CENTER>"
 
 
@@ -2141,11 +2141,11 @@ Public Class frmMain
 
 
 
-            '' DOMINIO WWW.CRYPTOCHAT4.COM
+            '' DOMINIO http://www.softandarts.com
             ''**********************************
             strSPOT = "Message Crypted with CryptoChat 4 Skype (" & _
                       Versione & "): " & Chr(13) & _
-                      "download it from http://www.cryptochat4.com" & Chr(13) & Chr(13)
+                      "download it from http://www.softandarts.com" & Chr(13) & Chr(13)
 
 
 
@@ -2445,7 +2445,7 @@ Public Class frmMain
                 '********************
                 'carica la prima volta il MIO BANNER
                 address = _
-                "http://www.cryptochat4.com/skype/banner/banner_MY.html"
+                "http://www.softandarts.com"
 
 
                 ' BANNER_MY_PRIMOAVVIO (SU wbBannerPrimoAvvio)
@@ -4399,7 +4399,7 @@ Public Class frmMain
         Try
 
             ' avvia il brownser sul rispettivo link
-            System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/help")
+            System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
         Catch ex As Exception
@@ -4415,7 +4415,7 @@ Public Class frmMain
         Try
 
             ' avvia il brownser sul rispettivo link
-            System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/blog")
+            System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
         Catch ex As Exception
@@ -4430,7 +4430,7 @@ Public Class frmMain
         Try
 
             ' avvia il brownser sul rispettivo link
-            System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/forum")
+            System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
         Catch ex As Exception
@@ -4444,7 +4444,7 @@ Public Class frmMain
         Try
 
             ' avvia il brownser sul rispettivo link
-            System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/thanks.aspx")
+            System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
         Catch ex As Exception
@@ -4458,7 +4458,7 @@ Public Class frmMain
         Try
 
             ' avvia il brownser sul rispettivo link
-            System.Diagnostics.Process.Start("http://www.cryptochat4.com")
+            System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
         Catch ex As Exception
@@ -4473,7 +4473,7 @@ Public Class frmMain
         Try
 
             ' avvia il brownser sul rispettivo link
-            System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/paypal_donate.html")
+            System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
         Catch ex As Exception
@@ -7912,7 +7912,7 @@ Public Class frmMain
         '            Try
 
         '                ' avvia il brownser sul rispettivo link
-        '                System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/blog")
+        '                System.Diagnostics.Process.Start("http://www.softandarts.com")
 
         '            Catch ex1 As Exception
 
@@ -10864,7 +10864,7 @@ DecriptaMessaggio:
                 Trim(Microsoft.VisualBasic.Left(pMessage.Body, 38))
 
 
-                ' QUI STESSA COSA CON NUOVO DOMINIO WWW.CRYPTOCHAT4.COM
+                ' QUI STESSA COSA CON NUOVO DOMINIO http://www.softandarts.com
                 '*******************************************************
                 Dim strMessaggioCriptato1 As String = _
                 Trim(Microsoft.VisualBasic.Left(pMessage.Body, 39))
@@ -10975,10 +10975,10 @@ DecriptaMessaggio:
 
 
 
-                '' VERSIONE CON DOMINIO WWW.SKYPECRYPTOCHAT.COM
+                '' VERSIONE CON DOMINIO http://www.softandarts.com
                 ''*********************************************
 
-                ' versione con "download it to" e WWW.SKYPECRYPTOCHAT.COM
+                ' versione con "download it to" e http://www.softandarts.com
                 '(ERRATA MA RETROCOMPATIBILITA CON PREC VERS)
                 '*******************************************
                 ' prende stringa SPOT
@@ -10990,7 +10990,7 @@ DecriptaMessaggio:
 
 
                 ' se stringa vecchia versione con "download it"
-                ' e WWW.SKYPECRYPTOCHAT.COM
+                ' e http://www.softandarts.com
                 If strSPOT.Contains("download it to") Then
 
 
@@ -11009,7 +11009,7 @@ DecriptaMessaggio:
                 Else
 
 
-                    ' qui abbiamo sempre il dominio WWW.SKYPECRYPTOCHAT.COM
+                    ' qui abbiamo sempre il dominio http://www.softandarts.com
 
 
 
@@ -11065,12 +11065,12 @@ DecriptaMessaggio:
 
 
 
-                '' VERSIONE CON DOMINIO WWW.CRYPTOCHAT4.COM
+                '' VERSIONE CON DOMINIO http://www.softandarts.com
                 ''*********************************************
                 If (strMessaggioCriptato1 = "Message Crypted with CryptoChat 4 Skype") Then
 
 
-                    ' versione con WWW.CRYPTOCHAT4.COM
+                    ' versione con http://www.softandarts.com
                     ' e versione assembly TUTTA A 2 CIFRE (00.00.00.01)
                     '**************************************************
 
@@ -11282,7 +11282,7 @@ DecriptaMessaggio:
                             '********
                             strSPOT5 = "This message was encrypted with an OLDER version of " & _
                             "CryptoChat 4 Skype: please ask YOUR FRIEND to upgrade to CryptoChat " & _
-                            "4 Skype Version 1.X.X." & Versione & " (or later) from http://www.cryptochat4.com " & _
+                            "4 Skype Version 1.X.X." & Versione & " (or later) from http://www.softandarts.com " & _
                             "or launch autoupgrade in to CryptoChat 4 Skype menu: ? > Check for New Version. Thank you !"
 
 
@@ -11427,7 +11427,7 @@ DecriptaMessaggio:
                     '********
                     strSPOT5 = "This message was encrypted with an OLDER version of " & _
                     "CryptoChat 4 Skype: please ask YOUR FRIEND to upgrade to CryptoChat " & _
-                    "4 Skype Version 1.X.X." & Versione & " (or later) from http://www.cryptochat4.com " & _
+                    "4 Skype Version 1.X.X." & Versione & " (or later) from http://www.softandarts.com " & _
                     "or launch autoupgrade in to CryptoChat 4 Skype menu: ? > Check for New Version. Thank you !"
 
 
@@ -13145,7 +13145,7 @@ FlashWindow:
                     ' VECCHIO SU HTTP:
                     '********************
                     'setta address URL del banner dinamicamente con numero casuale
-                    address = "http://www.cryptochat4.com/skype/banner/banner_" & _
+                    address = "http://www.softandarts.com" & _
                     intBANNER & ".html"
 
                     ' se no vuol dire che questo software ha i banner disabilitati
@@ -13159,11 +13159,11 @@ FlashWindow:
                     ' (SENZA PUBBLICITA') SUL SERVER 
                     '*************************************
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_MY_NOSPOT.html"
+                    "http://www.softandarts.com"
 
 
                     'address = _
-                    '"http://www.cryptochat4.com/skype/banner/banner_MY.html"
+                    '"http://www.softandarts.com"
 
 
                 End If
@@ -13283,7 +13283,7 @@ FlashWindow:
 
         Try
 
-            'request = CType(WebRequest.Create("http://www.cryptochat4.com"), HttpWebRequest)
+            'request = CType(WebRequest.Create("http://www.softandarts.com"), HttpWebRequest)
             request = CType(WebRequest.Create("https://secure.softandarts.net"), HttpWebRequest)
 
             response = CType(request.GetResponse(), HttpWebResponse)
@@ -13326,7 +13326,7 @@ FlashWindow:
 
         Try
 
-            request = CType(WebRequest.Create("http://www.cryptochat4.com"), HttpWebRequest)
+            request = CType(WebRequest.Create("http://www.softandarts.com"), HttpWebRequest)
             'request = CType(WebRequest.Create("https://secure.softandarts.net"), HttpWebRequest)
 
             response = CType(request.GetResponse(), HttpWebResponse)
@@ -13549,7 +13549,7 @@ FlashWindow:
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/blog")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -14711,12 +14711,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "your subscription to Crypto Utilities expired: please, renew it from: " & _
-                    "http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -14744,12 +14744,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "this feature is not currently enabled (Crypto Utilities): please, " & _
-                    "buy it from: http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "buy it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -14773,12 +14773,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
 
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                         "this feature is not currently enabled (Crypto Utilities) because your version of CryptoChat 4 Skype (" & My.Application.Info.Version.ToString & ") are discontinued: please, " & _
-                        "upgrade it from: http://www.cryptochat4.com, Thank you!", MsgBoxStyle.Information)
+                        "upgrade it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -14958,7 +14958,7 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                         'setta address URL del banner corrispondente
                         ' alla pagina della CRYPTO  UTILITIES
                         address = _
-                        "http://www.cryptochat4.com/skype/banner/banner_PRINTSCREEN.html"
+                        "http://www.softandarts.com"
 
 
                     Else
@@ -14969,11 +14969,11 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                         ' (SENZA PUBBLICITA') SUL SERVER 
                         '*************************************
                         address = _
-                        "http://www.cryptochat4.com/skype/banner/banner_MY_NOSPOT.html"
+                        "http://www.softandarts.com"
 
 
                         'address = _
-                        '"http://www.cryptochat4.com/skype/banner/banner_MY.html"
+                        '"http://www.softandarts.com"
 
 
 
@@ -15131,7 +15131,7 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     'setta address URL del banner corrispondente
                     ' alla pagina della CRYPTO  UTILITIES
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_CRYPTAFILE.html"
+                    "http://www.softandarts.com"
 
 
                 Else
@@ -15143,10 +15143,10 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     ' (SENZA PUBBLICITA') SUL SERVER 
                     '*************************************
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_MY_NOSPOT.html"
+                    "http://www.softandarts.com"
 
                     'address = _
-                    '"http://www.cryptochat4.com/skype/banner/banner_MY.html"
+                    '"http://www.softandarts.com"
 
 
 
@@ -15298,12 +15298,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "your subscription to Crypto Utilities expired: please, renew it from: " & _
-                    "http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -15325,12 +15325,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "this feature is not currently enabled (Crypto Utilities): please, " & _
-                    "buy it from: http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "buy it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -15350,12 +15350,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
 
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                         "this feature is not currently enabled (Crypto Utilities) because your version of CryptoChat 4 Skype (" & My.Application.Info.Version.ToString & ") are discontinued: please, " & _
-                        "upgrade it from: http://www.cryptochat4.com, Thank you!", MsgBoxStyle.Information)
+                        "upgrade it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -16452,7 +16452,7 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     'setta address URL del banner corrispondente
                     ' alla pagina della CRYPTO'S Utilities
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_DECRYPTAFILE.html"
+                    "http://www.softandarts.com"
 
 
                 Else
@@ -16463,10 +16463,10 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     ' (SENZA PUBBLICITA') SUL SERVER 
                     '*************************************
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_MY_NOSPOT.html"
+                    "http://www.softandarts.com"
 
                     'address = _
-                    '"http://www.cryptochat4.com/skype/banner/banner_MY.html"
+                    '"http://www.softandarts.com"
 
 
 
@@ -16615,12 +16615,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "your subscription to Crypto Utilities expired: please, renew it from: " & _
-                    "http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -16644,12 +16644,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "this feature is not currently enabled (Crypto Utilities): please, " & _
-                    "buy it from: http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "buy it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -16669,12 +16669,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
 
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                         "this feature is not currently enabled (Crypto Utilities) because your version of CryptoChat 4 Skype (" & My.Application.Info.Version.ToString & ") are discontinued: please, " & _
-                        "upgrade it from: http://www.cryptochat4.com, Thank you!", MsgBoxStyle.Information)
+                        "upgrade it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -16951,7 +16951,7 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     'setta address URL del banner corrispondente
                     ' alla pagina della CRYPTO  UTILITIES
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_CRYPTAFILE.html"
+                    "http://www.softandarts.com"
 
 
                 Else
@@ -16962,10 +16962,10 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     ' (SENZA PUBBLICITA') SUL SERVER 
                     '*************************************
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_MY_NOSPOT.html"
+                    "http://www.softandarts.com"
 
                     'address = _
-                    '"http://www.cryptochat4.com/skype/banner/banner_MY.html"
+                    '"http://www.softandarts.com"
 
 
 
@@ -17114,12 +17114,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "your subscription to Crypto Utilities expired: please, renew it from: " & _
-                    "http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -17141,12 +17141,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "this feature is not currently enabled (Crypto Utilities): please, " & _
-                    "buy it from: http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "buy it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -17166,12 +17166,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
 
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                         "this feature is not currently enabled (Crypto Utilities) because your version of CryptoChat 4 Skype (" & My.Application.Info.Version.ToString & ") are discontinued: please, " & _
-                        "upgrade it from: http://www.cryptochat4.com, Thank you!", MsgBoxStyle.Information)
+                        "upgrade it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -17305,7 +17305,7 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     'setta address URL del banner corrispondente
                     ' alla pagina della CRYPTO  UTILITIES
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_CRYPTAFILE.html"
+                    "http://www.softandarts.com"
 
 
                 Else
@@ -17316,10 +17316,10 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     ' (SENZA PUBBLICITA') SUL SERVER 
                     '*************************************
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_MY_NOSPOT.html"
+                    "http://www.softandarts.com"
 
                     'address = _
-                    '"http://www.cryptochat4.com/skype/banner/banner_MY.html"
+                    '"http://www.softandarts.com"
 
 
 
@@ -17467,12 +17467,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "your subscription to Crypto Utilities expired: please, renew it from: " & _
-                    "http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -17494,12 +17494,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "this feature is not currently enabled (Crypto Utilities): please, " & _
-                    "buy it from: http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "buy it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -17519,12 +17519,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
 
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                         "this feature is not currently enabled (Crypto Utilities) because your version of CryptoChat 4 Skype (" & My.Application.Info.Version.ToString & ") are discontinued: please, " & _
-                        "upgrade it from: http://www.cryptochat4.com, Thank you!", MsgBoxStyle.Information)
+                        "upgrade it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -17657,7 +17657,7 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     'setta address URL del banner corrispondente
                     ' alla pagina della CRYPTO  UTILITIES
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_CRYPTAFILE.html"
+                    "http://www.softandarts.com"
 
 
                 Else
@@ -17668,10 +17668,10 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     ' (SENZA PUBBLICITA') SUL SERVER 
                     '*************************************
                     address = _
-                    "http://www.cryptochat4.com/skype/banner/banner_MY_NOSPOT.html"
+                    "http://www.softandarts.com"
 
                     'address = _
-                    '"http://www.cryptochat4.com/skype/banner/banner_MY.html"
+                    '"http://www.softandarts.com"
 
 
 
@@ -17819,12 +17819,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "your subscription to Crypto Utilities expired: please, renew it from: " & _
-                    "http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -17846,12 +17846,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "this feature is not currently enabled (Crypto Utilities): please, " & _
-                    "buy it from: http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "buy it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -17871,12 +17871,12 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
 
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                         "this feature is not currently enabled (Crypto Utilities) because your version of CryptoChat 4 Skype (" & My.Application.Info.Version.ToString & ") are discontinued: please, " & _
-                        "upgrade it from: http://www.cryptochat4.com, Thank you!", MsgBoxStyle.Information)
+                        "upgrade it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -18870,7 +18870,7 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
         Try
 
             ' avvia il brownser sul rispettivo link
-            System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+            System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
         Catch ex As Exception
@@ -19060,7 +19060,7 @@ ByVal dwFlags As Integer, ByVal dwExtraInfo As Integer)
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/blog")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception

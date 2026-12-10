@@ -36,7 +36,7 @@ Partial Class News
         Me.wbBanner.ScriptErrorsSuppressed = True
         Me.wbBanner.Size = New System.Drawing.Size(692, 346)
         Me.wbBanner.TabIndex = 21
-        Me.wbBanner.Url = New System.Uri("http://www.cryptochat4.com/skype/News/News.aspx", System.UriKind.Absolute)
+        Me.wbBanner.Url = New System.Uri("http://www.softandarts.com", System.UriKind.Absolute)
         '
         'Timer1
         '

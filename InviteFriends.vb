@@ -70,7 +70,7 @@
             '*******
             strSPOT = "(hi) Message Crypted with CryptoChat 4 Skype " & _
                       ":" & Chr(13) & _
-                      "download it from http://www.cryptochat4.com" & Chr(13) & Chr(13)
+                      "download it from http://www.softandarts.com" & Chr(13) & Chr(13)
 
 
             ' MESSAGGIO CRYPTATO (FINTO)
@@ -83,7 +83,7 @@
             strSPOT2 = "Spread the word about CryptoChat 4 Skype to your friends " & _
             "and start having secure chat conversations over the Skype " & _
             "network today ... IS TOTALLY FREE !!!" & Chr(13) & Chr(13) & _
-            "Download it from http://www.cryptochat4.com"
+            "Download it from http://www.softandarts.com"
             
 
 

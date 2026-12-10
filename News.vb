@@ -34,7 +34,7 @@
 
             
             Dim address As String = _
-            "http://www.cryptochat4.com/skype/News/News.aspx"
+            "http://www.softandarts.com"
 
             wbBanner.Navigate(New Uri(address))
 
@@ -81,7 +81,7 @@
 
 
                 Dim address As String = _
-                "http://www.cryptochat4.com/skype/News/News.aspx"
+                "http://www.softandarts.com"
 
                 wbBanner.Navigate(New Uri(address))
 

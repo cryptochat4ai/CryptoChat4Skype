@@ -24,8 +24,8 @@ Skype closed in 2025, and the encryption used here does not meet today's standar
 > mechanism. Once two Crypto users have succesfully exchanged encryption keys, they can immediately start chatting
 > securely and privately"
 
-Sources: [Software Informer](https://crypto-chat-4-skype-a-simple-crypto-chat.software.informer.com/),
-[Free Download Manager](https://en.freedownloadmanager.org/Windows-PC/Crypto-Chat-4-Skype-A-simple-Crypto-Chat-for-Skype-TM-FREE.html)
+(from the description published at the time on software download sites; in Italy it was listed by
+[HTML.it](https://download.html.it/software/cryptochat-4-skype/))
 
 ## Why it is NOT secure (stated plainly)
 
@@ -76,8 +76,11 @@ Skype ha chiuso nel 2025, e la cifratura usata qui non è all'altezza degli stan
 
 ### Come veniva descritto all'epoca
 
-La citazione in inglese è qui sopra. Fonti: [Software Informer](https://crypto-chat-4-skype-a-simple-crypto-chat.software.informer.com/),
-[Free Download Manager](https://en.freedownloadmanager.org/Windows-PC/Crypto-Chat-4-Skype-A-simple-Crypto-Chat-for-Skype-TM-FREE.html)
+La citazione in inglese è qui sopra: è la descrizione pubblicata all'epoca sui siti di download di programmi.
+La scheda di [HTML.it](https://download.html.it/software/cryptochat-4-skype/) lo descriveva così:
+
+> «CryptoChat 4 Skype è un plugin gratuito che permette di effettuare chat in modo del tutto privato attraverso il
+> famoso programma VoIP. Il software usa una algoritmo RSA a 1024 bit per cifrare le comunicazioni tra due utenti.»
 
 ### Perché NON è sicuro (detto chiaramente)
 

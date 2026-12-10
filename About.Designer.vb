@@ -137,7 +137,7 @@ Partial Class About
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(209, 14)
         Me.Label1.TabIndex = 4
-        Me.Label1.Text = "www.cryptochat4.com"
+        Me.Label1.Text = "http://www.softandarts.com"
         Me.Label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         '
         'Timer1

@@ -408,12 +408,12 @@ Module varGlobali
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "your subscription to Crypto Tools (Email and WebStream Key exchange) expired: please, renew it from: " & _
-                    "http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -436,12 +436,12 @@ Module varGlobali
                     '********************************************
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "this feature is not currently enabled (Email and WebStream Key exchange): please, " & _
-                    "buy it from: http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                    "buy it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -458,12 +458,12 @@ Module varGlobali
 
                     MsgBox("Dear CryptoChat 4 Skype User, " & _
                         "this feature is not currently enabled (Email and WebStream Key exchange) because your version of CryptoChat 4 Skype (" & My.Application.Info.Version.ToString & ") are discontinued: please, " & _
-                        "upgrade it from: http://www.cryptochat4.com, Thank you!", MsgBoxStyle.Information)
+                        "upgrade it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                     Try
 
                         ' avvia il brownser sul rispettivo link
-                        System.Diagnostics.Process.Start("http://www.cryptochat4.com")
+                        System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                     Catch ex As Exception
@@ -663,17 +663,17 @@ Module varGlobali
                 'strSPOT = "Message Crypted with Skype Crypto Chat: " & Chr(13) & _
                 '                          "download it to http://www.softandarts.net/lfskypecryptochat/" & Chr(13) & Chr(13)
 
-                ' '' VERSIONE CON DOMINIO WWW.SKYPECRYPTOCHAT.COM
+                ' '' VERSIONE CON DOMINIO http://www.softandarts.com
                 ' ''*********************************************
                 'strSPOT = "Message Crypted with Skype Crypto Chat: " & Chr(13) & _
-                '          "download it from http://www.skypecryptochat.com" & Chr(13) & Chr(13)
+                '          "download it from http://www.softandarts.com" & Chr(13) & Chr(13)
 
 
-                '' DOMINIO WWW.CRYPTOCHAT4.COM
+                '' DOMINIO http://www.softandarts.com
                 ''**********************************
                 strSPOT = "Message Crypted with CryptoChat 4 Skype (" & _
                 Versione & "): " & Chr(13) & _
-                "download it from http://www.cryptochat4.com" & Chr(13) & Chr(13)
+                "download it from http://www.softandarts.com" & Chr(13) & Chr(13)
 
 
 
@@ -731,12 +731,12 @@ Module varGlobali
                 '********************************************
                 MsgBox("Dear CryptoChat 4 Skype User, " & _
                 "your subscription to Crypto Tools (Email and WebStream Key exchange) expired: please, renew it from: " & _
-                "http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                "http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                 Try
 
                     ' avvia il brownser sul rispettivo link
-                    System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                    System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                 Catch ex As Exception
@@ -756,12 +756,12 @@ Module varGlobali
                 '********************************************
                 MsgBox("Dear CryptoChat 4 Skype User, " & _
                 "this feature is not currently enabled (Email and WebStream Key exchange): please, " & _
-                "buy it from: http://www.cryptochat4.com/skype/Buy/Buy.aspx, Thank you!", MsgBoxStyle.Information)
+                "buy it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                 Try
 
                     ' avvia il brownser sul rispettivo link
-                    System.Diagnostics.Process.Start("http://www.cryptochat4.com/skype/Buy/Buy.aspx")
+                    System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                 Catch ex As Exception
@@ -778,12 +778,12 @@ Module varGlobali
 
                 MsgBox("Dear CryptoChat 4 Skype User, " & _
                     "this feature is not currently enabled (Email and WebStream Key exchange) because your version of CryptoChat 4 Skype (" & My.Application.Info.Version.ToString & ") are discontinued: please, " & _
-                    "upgrade it from: http://www.cryptochat4.com, Thank you!", MsgBoxStyle.Information)
+                    "upgrade it from: http://www.softandarts.com Thank you!", MsgBoxStyle.Information)
 
                 Try
 
                     ' avvia il brownser sul rispettivo link
-                    System.Diagnostics.Process.Start("http://www.cryptochat4.com")
+                    System.Diagnostics.Process.Start("http://www.softandarts.com")
 
 
                 Catch ex As Exception
